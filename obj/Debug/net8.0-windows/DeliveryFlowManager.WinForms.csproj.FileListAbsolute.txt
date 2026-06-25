@@ -12,3 +12,4 @@ C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug
 C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.pdb
 C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.genruntimeconfig.cache
 C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\ref\DeliveryFlowManager.WinForms.dll
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.sourcelink.json
