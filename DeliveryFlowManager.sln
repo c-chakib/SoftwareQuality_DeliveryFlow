@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryFlowManager.Domain", "DeliveryFlowManager.Domain\DeliveryFlowManager.Domain.csproj", "{GUID-DOMAIN}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryFlowManager.Application", "DeliveryFlowManager.Application\DeliveryFlowManager.Application.csproj", "{GUID-APP}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryFlowManager.Infrastructure", "DeliveryFlowManager.Infrastructure\DeliveryFlowManager.Infrastructure.csproj", "{GUID-INFRA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryFlowManager.Presentation", "DeliveryFlowManager.Presentation\DeliveryFlowManager.Presentation.csproj", "{GUID-PRES}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryFlowManager.Shared", "DeliveryFlowManager.Shared\DeliveryFlowManager.Shared.csproj", "{GUID-SHARED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{GUID-DOMAIN}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID-DOMAIN}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID-DOMAIN}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID-DOMAIN}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID-APP}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID-APP}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID-APP}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID-APP}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID-INFRA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID-INFRA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID-INFRA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID-INFRA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID-PRES}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID-PRES}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID-PRES}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID-PRES}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID-SHARED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID-SHARED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID-SHARED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID-SHARED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

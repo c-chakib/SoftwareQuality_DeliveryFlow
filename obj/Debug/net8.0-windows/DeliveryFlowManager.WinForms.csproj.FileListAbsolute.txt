@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\bin\Debug\net8.0-windows\DeliveryFlowManager.WinForms.exe
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\bin\Debug\net8.0-windows\DeliveryFlowManager.WinForms.deps.json
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\bin\Debug\net8.0-windows\DeliveryFlowManager.WinForms.runtimeconfig.json
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\bin\Debug\net8.0-windows\DeliveryFlowManager.WinForms.dll
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\bin\Debug\net8.0-windows\DeliveryFlowManager.WinForms.pdb
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.AssemblyInfo.cs
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.dll
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\refint\DeliveryFlowManager.WinForms.dll
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.pdb
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\DeliveryFlowManager.WinForms.genruntimeconfig.cache
+C:\Users\DELL\Desktop\DeliveryFlowManager\SoftwareQuality_DeliveryFlow\obj\Debug\net8.0-windows\ref\DeliveryFlowManager.WinForms.dll
